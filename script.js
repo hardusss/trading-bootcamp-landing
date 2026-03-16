@@ -25,21 +25,21 @@ const reviewsData = [
         name: "Allison Franci",
         date: "May 06, 2022",
         text: "Absolutely the best most honest people in the game!! Paul was awesome and I will be doing more with BOWS!! Thank you - Anthony",
-        avatar: "https://i.pravatar.cc/150?img=47",
+        avatar: "./assets/img/review-user-avatar.svg",
         rating: 4
     },
     {
         name: "Allison Franci",
         date: "May 06, 2022",
         text: "Absolutely the best most honest people in the game!! Paul was awesome and I will be doing more with BOWS!! Thank you - Anthony",
-        avatar: "https://i.pravatar.cc/150?img=47",
+        avatar: "./assets/img/review-user-avatar.svg",
         rating: 4
     },
     {
         name: "Allison Franci",
         date: "May 06, 2022",
         text: "Absolutely the best most honest people in the game!! Paul was awesome and I will be doing more with BOWS!! Thank you - Anthony",
-        avatar: "https://i.pravatar.cc/150?img=47",
+        avatar: "./assets/img/review-user-avatar.svg",
         rating: 4
     }
 ];
