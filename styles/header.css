@@ -1,0 +1,90 @@
+.header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-top: 26px;
+    padding-right: 120px;
+    padding-bottom: 20px;
+    padding-left: 120px;
+    align-items: center;
+}
+
+.logo {
+    width: 83px;
+    height: 50px;
+}
+
+.nav-list {
+    display: flex;
+    gap: 22px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+.nav-link {
+    font-family: 'Neue Haas Grotesk Display', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0.05em;
+    color: #ffffff;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+.nav-link:hover {
+    opacity: 0.7;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+}
+
+.button {
+    border-radius: 16px;
+    border-width: 1px;
+    border-style: solid;
+    cursor: pointer;
+}
+
+.search-button {
+    width: 40px;
+    height: 40px;
+    padding: 12px;
+    gap: 12px;
+    border-color: #15A35266;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.login-button {
+    width: 102px;
+    height: 44px;
+    padding: 12px;
+    gap: 12px;
+    border-color: #15A352;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 32px;
+    padding-right: 32px;
+}
+
+.login-text {
+    font-family: 'Neue Haas Grotesk Display', sans-serif;
+    color: #15A352;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.05em;
+}
